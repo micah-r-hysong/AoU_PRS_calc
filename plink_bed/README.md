@@ -53,7 +53,7 @@ base\_directory: “/home/jupyter/workspace/workspace-bucket/calculate\_pgs/work
 | plink_bed_parallel.sh | 005_run_plink_bash.ipynb | Base_directory | Bash script for plink |
 | latest_run.env | “ “ | Base_directory/plink_results | Run_id, output_path, PGS_ID |
 | ${PGS}_GRCh38_${RUN_ID} | “ “ | “ “ | Folder with score files and logs per chromosome |
-| ${PGS}_combined_chr1_22_${RUN_ID}.csv | 010_combine_chr_check_QC.ipynb | Base_directory/plink_results/${PGS}_GRCh38_${RUN_ID} | Person id and their score |
+| ${PGS}_combined_all_chr_${RUN_ID}.csv | 010_combine_chr_check_QC.ipynb | Base_directory/plink_results/${PGS}_GRCh38_${RUN_ID} | Person id and their score |
 | variants_incorporated_by_chr_${PGS}_${RUN_ID}.csv | “ “ | “ “ | Number of variants by chr, total and percent of variants incorporated |
 | percent_incorperated_${PGS_IDs}_${RUN\_ID}.csv | “ “ | “ “ | Percent of variants incorporated across multiple PGS |
 | pre_adjusted_score_density.png | 015_genetic_ancestry_adjustment.ipynb | “” | Pre genetic ancestry adjustment PGS distribution colored by ancestry groups |
